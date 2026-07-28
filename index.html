@@ -68,6 +68,65 @@
             margin: 15px 0;
         }
 
+        /* Seção de Personagens */
+        .section-title {
+            text-align: center;
+            color: #bfa15f;
+            margin-top: 40px;
+        }
+
+        .characters-container {
+            display: flex;
+            gap: 20px;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .char-card {
+            background-color: #251d3a;
+            border: 1px solid #3d2f5c;
+            border-radius: 8px;
+            padding: 15px;
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .char-thumb {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid #bfa15f;
+        }
+
+        .char-card h3 {
+            color: #e0d9f0;
+            margin: 10px 0;
+        }
+
+        .char-btn {
+            background-color: #3d2f5c;
+            color: #bfa15f;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            list-style: none;
+            font-weight: bold;
+        }
+
+        .char-info {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #1a1525;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+
         /* Rodapé */
         footer {
             text-align: center;
@@ -87,28 +146,94 @@
     </header>
 
     <main>
-        <article>
-            <h2>Sinopse & Informações
+        <section class="characters-section">
+            <h2 class="section-title">Bruxas da Academia</h2>
             
-            <img class="post-img" src="https://festivalteen.com.br/wp-content/uploads-webpc/uploads/2019/08/O-Pior-das-Bruxas-descubra-a-s%C3%A9rie-que-est%C3%A1-em-alta-na-Netflix.png.webp
-            " alt="Estética Mágica">
-            
-            <p>Em A Pior das Bruxas, Mildred é uma jovem bruxa que frequenta uma escola de magia, a Cackle Academy for Witches. Desajeitada, todos pensam que ela não tem talento e nunca vai passar de ano. Isso faz com que ganhe a fama de uma das piores alunas de todo o colégio. Por sorte, Milred não está sozinha e conta com duas amigas inseparáveis: Maud Spellbody e Enid Nightshade sempre acompanham Mildred em suas aventuras, que geralmente não terminam bem para nenhuma das três.
+            <div class="characters-container">
+                
+                <div class="char-card">
+                    <img class="char-thumb" src="https://static.wikia.nocookie.net/worstwitchw/images/6/68/12186371-low-.jpg/revision/latest/scale-to-width/360?cb=20170116002803" alt="Mildred Hubble">
+                    <h3>Mildred Hubble</h3>
+                    
+                    <details>
+                        <summary class="char-btn">Clique para saber mais</summary>
+                        <div class="char-info">
+                            <p>A protagonista desastrada, cheia de boas intenções e com um coração enorme.</p>
+                        </div>
+                    </details>
+                    
+                    <br>
+                    <form style="display: inline;">
+                        <button type="button" onclick="this.innerHTML = '🔮 Curtido!'">🔮 Curtir</button>
+                    </form>
+                </div>
 
-Mas elas vão precisar enfrentar Ethel Hallow, uma estudante de alta classe que vem de uma família de bruxas muito poderosas. Por trás de sua imagem perfeita e de seu comportamento impecável, Ethel mantém uma face obscura: ela se dedica, secretamente, a tornar a vida impossível para Milred e suas companheiras.</p>
+                <div class="char-card">
+                    <img class="char-thumb" src="https://static.wikia.nocookie.net/worstwitchw/images/c/cc/121482_-_Copy.jpg/revision/latest?cb=20161112010058" alt="Maud Spellbody">
+                    <h3>Maud Spellbody</h3>
+                    
+                    <details>
+                        <summary class="char-btn">Clique para saber mais</summary>
+                        <div class="char-info">
+                            <p>A melhor amiga de Mildred, muito leal, dedicada e inteligente.</p>
+                        </div>
+                    </details>
+                    
+                    <br>
+                    <form style="display: inline;">
+                        <button type="button" onclick="this.innerHTML = '🔮 Curtido!'">🔮 Curtir</button>
+                    </form>
+                </div>
+
+                <div class="char-card">
+                    <img class="char-thumb" src="https://static.wikia.nocookie.net/chamberlaindiaries/images/4/4c/Hallow.jpg/revision/latest?cb=20170809184324" alt="Ethel Hallow">
+                    <h3>Ethel Hallow</h3>
+                    
+                    <details>
+                        <summary class="char-btn">Clique para saber mais</summary>
+                        <div class="char-info">
+                            <p>A rival de Mildred, vinda de uma tradicional família de bruxas.</p>
+                        </div>
+                    </details>
+                    
+                    <br>
+                    <form style="display: inline;">
+                        <button type="button" onclick="this.innerHTML = '🔮 Curtido!'">🔮 Curtir</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <article>
+            <h2>Sinopse & Informações</h2>
+            
+            <img class="post-img" src="https://festivalteen.com.br/wp-content/uploads-webpc/uploads/2019/08/O-Pior-das-Bruxas-descubra-a-s%C3%A9rie-que-est%C3%A1-em-alta-na-Netflix.png.webp" alt="Estética Mágica">
+            
+            <p>Em A Pior das Bruxas, Mildred é uma jovem bruxa que frequenta uma escola de magia, a Cackle Academy for Witches. Desajeitada, todos pensam que ela não tem talento e nunca vai passar de ano. Isso faz com que ganhe a fama de uma das piores alunas de todo o colégio. Por sorte, Milred não está sozinha e conta com duas amigas inseparáveis: Maud Spellbody e Enid Nightshade sempre acompanham Mildred em suas aventuras, que geralmente não terminam bem para nenhuma das três.</p>
+
+            <p>Mas elas vão precisar enfrentar Ethel Hallow, uma estudante de alta classe que vem de uma família de bruxas muito poderosas. Por trás de sua imagem perfeita e de seu comportamento impecável, Ethel mantém uma face obscura: ela se dedica, secretamente, a tornar a vida impossível para Milred e suas companheiras.</p>
+
+            <form style="display: inline;">
+                <button type="button" onclick="this.innerHTML = '🔮 Curtido!'">🔮 Curtir</button>
+            </form>
         </article>
 
         <article>
             <h2>Mildred e seu gato Malhado</h2>
             <img class="post-img" src="https://tse4.mm.bing.net/th/id/OIP.w8E9zIR1Hlsfw88iDaJB6QHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Gato">
             
-            <p>Na Academia Cackle, a tradição dita que toda bruxa deve receber um gato preto para ser seu companheiro e ajudá-lo a canalizar a magia. No entanto, como Mildred chega atrasada e tudo com ela tende a ser um pouco fora do padrão, ela acaba recebendo o último gato disponível: um gatinho malhado, listrado de cinza, que tem medo de altura e não consegue se segurar direito na vassoura.
-Assim como Mildred é vista como a "pior das bruxas", Malhado é visto como o "pior dos gatos". Eles são dois desajustados que encontram conforto um no outro.</p>
+            <p>Na Academia Cackle, a tradição dita que toda bruxa deve receber um gato preto para ser seu companheiro e ajudá-lo a canalizar a magia. No entanto, como Mildred chega atrasada e tudo com ela tende a ser um pouco fora do padrão, ela acaba recebendo o último gato disponível: um gatinho malhado, listrado de cinza, que tem medo de altura e não consegue se segurar direito na vassoura.</p>
+            <p>Assim como Mildred é vista como a "pior das bruxas", Malhado é visto como o "pior dos gatos". Eles são dois desajustados que encontram conforto um no outro.</p>
+
+            <form style="display: inline;">
+                <button type="button" onclick="this.innerHTML = '🔮 Curtido!'">🔮 Curtir</button>
+            </form>
         </article>
     </main>
 
     <footer>
-        <p>&copy; 2026 - Feito com magica para aqueles que amam magia.</p>
+        <p>&copy; 2026 - Feito com mágica para aqueles que amam magia.</p>
     </footer>
 
 </body>
